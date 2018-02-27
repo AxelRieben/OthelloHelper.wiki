@@ -1,19 +1,18 @@
 # Introduction
-
-
+OthelloHelper est une application de reconnaissance et de traitement d'image réalisée dans le cadre du cours d'imagerie numérique de la He-Arc. Son but est de proposer le meilleur coup à jouer à partir d'une photo d'un plateau de jeu Othello.
 
 # Objectifs
+Ce chapitre décrit les objectifs du projet. En premier, les objectifs primaires renseignent sur les éléments essentiels pour une application considérée comme terminée. Ensuite, les objectifs secondaires donnent quelques fonctionnalités supplémentaires facultatives qui peuvent venir se greffer et apporter un plus au projet.
 
 ## Primaires
 
 1. Prendre une photo du plateau du jeu de l'Othello
-2. Choix de la couleur du joueur courant (via GUI)
-3. Analayse de l'image 
-4. Calculs des coups possibles (et définir le meilleur coup avec IA)
-5. Affichage sur la photo les coups jouable
-6. Affichage en surbrillance du meilleur coup
+2. Choix de la couleur du joueur courant (noir ou blanc) via l'interface graphique
+3. Analyse de l'image (prétraitement, reconnaissance de la grille)
+4. Calcul des coups possibles et du meilleur coup selon une IA
 
 ## Secondaires
 
-- GUI Sexy
-- Mobile App
+- Affichage en surbrillance sur la photo des coups jouable et du meilleur coup
+- Interface graphique conviviale
+- Mettre en place le projet sur smartphone
