@@ -1,1 +1,1 @@
-Welcome to the OthelloHelper wiki!
+1. [Cahier des charges](https://github.com/AxelRieben/OthelloHelper/wiki/Cahier-des-charges)
